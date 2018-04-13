@@ -33,7 +33,7 @@ type: item
 attributes:
     set name to "Mob Hijacker"
     set description to "Left-click a mob to hijack it!"
-    set texture "example_texture"
+    set texture to "example_texture"
 
 hit_entity:
     tell attacker to ride target
