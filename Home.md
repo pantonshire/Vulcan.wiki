@@ -13,7 +13,7 @@ All of the code written must be contained in different "behaviours". A behaviour
 I added a lot of new features to the language in version alpha 0.2.0: declaring and assigning variables, selection and iteration. Vulcan now supports if statements, repeat loops (which are just for loops) and while loops.
 
 # Downloads
-See the [dowloads page](https://github.com/Pantonshire/Vulcan/wiki/Downloads "Downloads") for a list of downloads.  
+See the [downloads page](https://github.com/Pantonshire/Vulcan/wiki/Downloads "Downloads") for a list of downloads.  
 
 # Changelog
 See the changelog [here](https://github.com/Pantonshire/Vulcan/blob/master/Changelog.md#changelog "Changelog").  
