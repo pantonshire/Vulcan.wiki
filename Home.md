@@ -12,6 +12,10 @@ All of the code written must be contained in different "behaviours". A behaviour
   
 I added a lot of new features to the language in version alpha 0.2.0: declaring and assigning variables, selection and iteration. Vulcan now supports if statements, repeat loops (which are just for loops) and while loops.
 
+# Changelog
+See the changelog [here](https://github.com/Pantonshire/Vulcan/blob/master/Changelog.md#changelog "Changelog").  
+I update the changelog as often as possible, but it may not be fully up-to-date.
+
 # Planned features
 * "player" type for changing player attributes and recieving player-based events
 * "world" type for doing worldgen stuff
