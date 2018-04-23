@@ -2,6 +2,7 @@ This page is under construction, not yet finished!
 # Settings File
 
 # Syntax
+* [Variables and constants](https://github.com/Pantonshire/Vulcan/wiki/Variables-and-constants)
 
 # Data Types
 
