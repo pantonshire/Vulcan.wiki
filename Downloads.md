@@ -20,3 +20,7 @@ Older versions of Vulcan.
 * [Vulcan Alpha 0.0.3](https://www.dropbox.com/s/wyozvpzyv8je4nw/vulcan-alpha-0.0.3.jar?dl=0 "Alpha 0.0.3")  
 * [Vulcan Alpha 0.0.2](https://www.dropbox.com/s/o6tn2rlp44eo6pu/vulcan-alpha-0.0.2.jar?dl=0 "Alpha 0.0.2")   
 * [Vulcan Alpha 0.0.1](https://www.dropbox.com/s/6kws97t78ps6fmn/vulcan-alpha-0.0.1.jar?dl=0 "Alpha 0.0.1")
+
+## Example Textures
+Some example textures that you can use if you don't want to make your own. I'll keep adding to these.
+* [Example texture pack](https://www.dropbox.com/sh/92plad07bhvyc7y/AAABR7DOssHfNkPk9EMtyQpVa?dl=0 "Example texture pack")
